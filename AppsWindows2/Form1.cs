@@ -12,6 +12,7 @@ namespace AppsWindows2
             InitializeComponent();
             txtEdad.MaxLength = 2;
             txtApellido.MaxLength = 30;
+            //comentario para ver cambios en GitHub
 
         }
 
